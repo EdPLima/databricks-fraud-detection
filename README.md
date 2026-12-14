@@ -2,7 +2,7 @@
 
 Pipeline de machine learning para detectar transações fraudulentas no Databricks com Feature Store, serving em tempo real, monitoramento MLOps e pipeline de retreino Champion/Challenger.
 <p align="center">
-  <img src="docs/images/Arquitetura MLOps para Detecção de Fraudes.png" alt="Arquitetura MLOps para Detecção de Fraudes" width="700"/>
+  <img src="docs/images/Arquitetura MLOps para Detecção de Fraudes 2026-12-14 01:41:19.png" alt="Arquitetura MLOps para Detecção de Fraudes" width="700"/>
 </p>
 
 
@@ -276,7 +276,7 @@ A segmentação em 4 faixas permite priorização de revisão:
 
 O projeto segue as melhores práticas do [Databricks MLOps Stacks](https://docs.databricks.com/aws/en/machine-learning/mlops/mlops-stacks/) com ambientes isolados, orquestração via DABs e padrão Champion/Challenger (planejado).
 
-![MLOps Architecture](docs/images/mlops-architecture.png)
+![MLOps Architecture](docs/images/Arquitetura%20MLOps%20para%20Detec%C3%A7%C3%A3o%20de%20Fraudes%202026-12-14%2001%3A41%3A19.png)
 
 **Componentes principais:**
 * **Git Provider:** Versionamento de código no Databricks Repo
